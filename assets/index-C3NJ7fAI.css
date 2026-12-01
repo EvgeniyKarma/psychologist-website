@@ -8,3 +8,25 @@
     margin-inline: auto;
   }
 }
+
+/* Long method names and the privacy heading must not widen grid tracks. */
+#methods > .grid > .reveal {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+#methods h2 {
+  hyphens: auto;
+}
+#methods li {
+  max-width: 100%;
+}
+@media (max-width: 1023px) {
+  #methods > .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+/* Price cards use the same intrinsic grid sizing on narrow phones. */
+#prices .grid > .reveal {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
