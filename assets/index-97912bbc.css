@@ -15,6 +15,9 @@
   overflow-wrap: anywhere;
 }
 #methods h2 {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 500;
   hyphens: auto;
 }
 #methods li {
@@ -29,4 +32,8 @@
 #prices .grid > .reveal {
   min-width: 0;
   overflow-wrap: anywhere;
+}
+
+@media (max-width: 639px) {
+  #methods > .grid > .reveal { padding-inline: 24px; }
 }
