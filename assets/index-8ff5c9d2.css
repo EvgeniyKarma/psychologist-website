@@ -37,3 +37,16 @@
 @media (max-width: 639px) {
   #methods > .grid > .reveal { padding-inline: 24px; }
 }
+
+/* Diploma image and accessible Radix dialog, shared with existing site dialogs. */
+.diploma-preview { display: block; width: 100%; margin-top: 2rem; overflow: hidden; border-radius: 1rem; background: hsl(var(--secondary)); color: hsl(var(--primary)); text-align: left; }
+.diploma-preview img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; }
+.diploma-preview > span { display: flex; justify-content: space-between; padding: .875rem 1rem; font-size: .875rem; }
+.diploma-preview:hover { box-shadow: 0 0 0 1px hsl(var(--primary) / .4); }
+.diploma-preview:focus-visible, .diploma-zoom:focus-visible { outline: 2px solid hsl(var(--primary)); outline-offset: 4px; }
+.diploma-dialog { width: calc(100vw - 24px); max-width: 1120px; max-height: 94dvh; padding: 24px; border-radius: 24px; overflow-y: auto; }
+.diploma-canvas { max-height: 72dvh; overflow: auto; border-radius: 12px; background: hsl(var(--secondary)); }
+.diploma-zoom { display: block; min-width: 100%; }
+.diploma-full { display: block; width: auto; height: auto; max-width: 100%; max-height: 72dvh; margin-inline: auto; cursor: zoom-in; }
+.diploma-full.is-zoomed { width: 1448px; max-width: none; max-height: none; cursor: zoom-out; }
+@media (max-width: 639px) { .diploma-dialog { padding: 20px 12px 12px; } .diploma-dialog h2, .diploma-dialog h2 + p { padding-inline: 8px; padding-right: 24px; } }
